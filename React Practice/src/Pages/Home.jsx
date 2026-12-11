@@ -9,30 +9,30 @@ function Home() {
     // const name = "John Cena"
 
     const student = {
-        name: "Student A",
-        id: 5646,
+        name: "Sarder Huzaifa Siam",
+        id: 11230321258,
         department: "CSE",
         section: "7B"
     }
 
     const students = [
         {
-            name: "Student A",
-            id: 5646,
-            department: "CSE",
-            section: "7B"
+            name: "Saimum Sadad",
+            id: 2222,
+            department: "ME",
+            section: "5A"
         },
         {
-            name: "Student B",
+            name: "Kazi Talha",
             id: 767,
             department: "EEE",
-            section: "7A"
+            section: "2A"
         },
         {
-            name: "Student C",
+            name: "Shad Mir",
             id: 98,
-            department: "EEE",
-            section: "7A"
+            department: "ELL",
+            section: "1A"
         }
     ]
 
