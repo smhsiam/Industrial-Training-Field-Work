@@ -1,9 +1,11 @@
+import Header from '../components/Header.jsx'
 function About(){
-    return(
-        <>
-            <h1 className="text-blue-500">This is the Home Page</h1>
-        </>
-    
-    )
+  return(
+    <>
+    <Header/>
+      <p>This is about page</p>
+    </>
+  )
 }
+
 export default About
