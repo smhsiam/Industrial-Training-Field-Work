@@ -43,9 +43,9 @@ function Home() {
             {/* show single student info from object */}
             <div className='p-4 border w-fit mx-auto my-5'>
                 <h1>The student name is: {student.name}</h1>
-                <h1>ID: </h1>
-                <h1>Department: </h1>
-                <h1>Section: </h1>
+                <h1>ID: {student.id}</h1>
+                <h1>Department: {student.department}</h1>
+                <h1>Section: {student.section}</h1>
             </div>
             <div className="my-5 flex justify-center">
                 <button onClick={()=>setShow(true)} className='px-2 py-1 border bg-amber-600 text-white rounded-md cursor-pointer'>Show All Students</button>
@@ -67,6 +67,7 @@ function Home() {
                         }
 
                     </div>
+
                 ) : (
                     <h1 className='text-center text-red-500 my-5'>No students founded</h1>
                 )
