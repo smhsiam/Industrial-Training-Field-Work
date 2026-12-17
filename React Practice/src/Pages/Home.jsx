@@ -19,7 +19,7 @@ function Home() {
         {
             name: "Saimum Sadad",
             id: 2222,
-            department: "ME",
+            department: "STA",
             section: "5A"
         },
         {
@@ -47,11 +47,15 @@ function Home() {
                 <h1>Department: {student.department}</h1>
                 <h1>Section: {student.section}</h1>
             </div>
+
             <div className="my-5 flex justify-center">
                 <button onClick={()=>setShow(true)} className='px-2 py-1 border bg-amber-600 text-white rounded-md cursor-pointer'>Show All Students</button>
             </div>
+            
             <hr />
+
             {/* show multiple student info from array of object */}
+
             {
                 show === true ? (
                     <div className='grid grid-cols-3 gap-5 px-10 my-5'>
@@ -65,6 +69,12 @@ function Home() {
                                 </div>
                             ))
                         }
+
+            <div className="my-5 flex justify-center">
+                <button onClick={()=>setShow(false)} className='px-2 py-1 border bg-amber-600 text-white rounded-md cursor-pointer'>Hide All Students</button>
+            </div>            
+
+
 
                     </div>
 
